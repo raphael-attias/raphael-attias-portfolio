@@ -36,6 +36,9 @@ intelligence artificielle, basé à Marseille, France. Fondateur de Stormsecurit
 - Formation : https://raphaelattias.fr/#formation
 - Contact : https://raphaelattias.fr/#contact
 
+## Projet open source
+- Marco, assistant vocal et agent IA local pour Mac : https://www.stormsecurity.fr/marco (code : https://github.com/raphael-attias/marco)
+
 ## Liens
 - GitHub : https://github.com/raphael-attias
 - LinkedIn : https://www.linkedin.com/in/raphael-attias-b3090b298/
