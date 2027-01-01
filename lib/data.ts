@@ -10,7 +10,7 @@ export const site = {
   company: 'Stormsecurity',
   location: 'Marseille, France',
   email: 'rapatt@littlestorm.eu',
-  url: 'https://raphaelattias.fr', // TODO: remplacer par le domaine final si différent
+  url: 'https://www.littlestorm.eu',
 } as const;
 
 export const links = {
@@ -272,7 +272,7 @@ export const projects: Project[] = [
     tags: ['Sécurité', 'Infrastructure'],
     description:
       "Projet open source lié à l'écosystème de sécurité et de souveraineté numérique développé par l'auteur.",
-    href: 'https://github.com/raphael-attias/Sanctuaire-Hades',
+    href: 'https://freenigma.stormsecurity.fr/app-hades',
   },
   {
     title: 'Freenigma',

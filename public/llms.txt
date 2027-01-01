@@ -24,17 +24,17 @@ intelligence artificielle, basé à Marseille, France. Fondateur de Stormsecurit
 - NeoXam, IT Security (alternance, août 2024 à juillet 2026)
 
 ## Sections du site
-- À propos : https://raphaelattias.fr/#a-propos
-- Expérience professionnelle : https://raphaelattias.fr/#experience
-- Projets : https://raphaelattias.fr/#projets
-- Missions & clients : https://raphaelattias.fr/#missions
-- Stormsecurity : https://raphaelattias.fr/#storm-security
-- Homelab : https://raphaelattias.fr/#homelab
-- Conférences & prises de parole : https://raphaelattias.fr/#conferences
-- Recherche & écriture : https://raphaelattias.fr/#recherche
-- Compétences : https://raphaelattias.fr/#competences
-- Formation : https://raphaelattias.fr/#formation
-- Contact : https://raphaelattias.fr/#contact
+- À propos : https://www.littlestorm.eu/#a-propos
+- Expérience professionnelle : https://www.littlestorm.eu/#experience
+- Projets : https://www.littlestorm.eu/#projets
+- Missions & clients : https://www.littlestorm.eu/#missions
+- Stormsecurity : https://www.littlestorm.eu/#storm-security
+- Homelab : https://www.littlestorm.eu/#homelab
+- Conférences & prises de parole : https://www.littlestorm.eu/#conferences
+- Recherche & écriture : https://www.littlestorm.eu/#recherche
+- Compétences : https://www.littlestorm.eu/#competences
+- Formation : https://www.littlestorm.eu/#formation
+- Contact : https://www.littlestorm.eu/#contact
 
 ## Liens
 - GitHub : https://github.com/raphael-attias
@@ -43,5 +43,3 @@ intelligence artificielle, basé à Marseille, France. Fondateur de Stormsecurit
 - Stormsecurity : https://www.stormsecurity.fr/
 - Freenigma : https://freenigma.stormsecurity.fr/
 - Ekkhoo : https://ekkhoo.com/
-
-<!-- TODO: mettre à jour les URLs ci-dessus si le domaine final diffère de https://raphaelattias.fr -->
