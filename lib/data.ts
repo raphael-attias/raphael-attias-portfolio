@@ -218,6 +218,20 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: 'Marco',
+    span: 6,
+    featured: true,
+    tagline: 'Assistant vocal et agent IA local pour Mac',
+    tags: ['Swift', 'Python', 'LLM locaux', 'Ollama', 'MCP', 'Open source'],
+    description:
+      "Assistant vocal et agent open source pour Mac Apple Silicon, dérivé de Freefall. On lui parle ou on lui écrit : il répond, cherche, ou clique et tape dans les apps. Les modèles tournent sur le Mac, sans compte ni abonnement. Il demande un accord avant les actions risquées et rend compte de ce qu'il a fait. Version de développement : 48 Go de mémoire pour un pilotage utilisable.",
+    href: 'https://github.com/raphael-attias/marco',
+    relatedLink: {
+      label: 'Présentation et limites',
+      href: 'https://www.stormsecurity.fr/marco',
+    },
+  },
+  {
     title: 'Pharos IAC',
     span: 3,
     featured: true,
